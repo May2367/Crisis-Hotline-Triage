@@ -73,12 +73,6 @@ lifeline-triage-ai/
 
 ## Setup
 
-**Install dependencies**
-
-```bash
-pip install -r requirements.txt
-```
-
 **PyTorch (CPU-only — works on Chrome OS and most laptops)**
 
 ```bash
